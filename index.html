@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Noti News</title>
+
+  <link rel="stylesheet" href="styles.css"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- TOP BAR -->
+
+  <div class="topbar">
+    <p>ÚLTIMO MOMENTO • Noticias actualizadas en tiempo real</p>
+  </div>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">
+      Noticias
+    </div>
+
+    <nav id="menu">
+
+      <a href="#">Inicio</a>
+      <a href="#">Política</a>
+      <a href="#">Deportes</a>
+      <a href="#">Sociedad</a>
+      <a href="#">Cultura</a>
+      <a href="#">Turismo</a>
+
+    </nav>
+
+    <div class="menu-btn" id="menuBtn">
+      ☰
+    </div>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1400&auto=format&fit=crop" alt="news">
+
+    <div class="hero-content">
+
+      <span class="category">SOCIEDAD</span>
+
+      <h1>
+        Zona Oeste sigue creciendo con nuevos proyectos tecnológicos y culturales
+      </h1>
+
+      <p>
+        Información clara, rápida y moderna para toda la región.
+      </p>
+
+      <button>
+        Leer más
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- MAIN -->
+
+  <!-- =========================
+     AGREGA ESTO DEBAJO DEL HERO
+========================= -->
+
+<section class="categories-section">
+
+  <button class="filter-btn active" data-category="all">
+    Inicio
+  </button>
+
+  <button class="filter-btn" data-category="politica">
+    Política
+  </button>
+
+  <button class="filter-btn" data-category="deportes">
+    Deportes
+  </button>
+
+  <button class="filter-btn" data-category="sociedad">
+    Sociedad
+  </button>
+
+  <button class="filter-btn" data-category="cultura">
+    Cultura
+  </button>
+
+  <button class="filter-btn" data-category="turismo">
+    Turismo
+  </button>
+
+</section>
+
+<!-- =========================
+     CARRUSEL PRINCIPAL
+========================= -->
+
+<section class="carousel-section">
+
+  <div class="carousel-container">
+
+    <div class="carousel-slide active">
+      <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1400&auto=format&fit=crop">
+    </div>
+
+    <div class="carousel-slide">
+      <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1400&auto=format&fit=crop">
+    </div>
+
+    <div class="carousel-slide">
+      <img src="https://images.unsplash.com/photo-1523995462485-3d171b5c8fa9?q=80&w=1400&auto=format&fit=crop">
+    </div>
+
+    <button class="prev">
+      ❮
+    </button>
+
+    <button class="next">
+      ❯
+    </button>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     NEWS GRID
+========================= -->
+
+<section class="section">
+
+  <div class="section-title">
+    Últimas Noticias
+  </div>
+
+  <div class="news-grid" id="newsGrid">
+
+    <!-- POLITICA -->
+
+    <article class="card" data-category="politica">
+
+      <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+
+        <span class="mini-category">
+          POLÍTICA
+        </span>
+
+        <h3>
+          Nuevas propuestas impulsan el desarrollo regional
+        </h3>
+
+        <p>
+          Autoridades locales presentaron proyectos para modernizar la ciudad.
+        </p>
+
+      </div>
+
+    </article>
+
+    <!-- DEPORTES -->
+
+    <article class="card" data-category="deportes">
+
+      <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+
+        <span class="mini-category">
+          DEPORTES
+        </span>
+
+        <h3>
+          El campeonato regional genera récord de público
+        </h3>
+
+        <p>
+          Equipos locales atraen miles de personas cada fin de semana.
+        </p>
+
+      </div>
+
+    </article>
+
+    <!-- SOCIEDAD -->
+
+    <article class="card" data-category="sociedad">
+
+      <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+
+        <span class="mini-category">
+          SOCIEDAD
+        </span>
+
+        <h3>
+          Nuevas obras mejoran la movilidad urbana
+        </h3>
+
+        <p>
+          Vecinos destacan los cambios realizados durante este año.
+        </p>
+
+      </div>
+
+    </article>
+
+    <!-- CULTURA -->
+
+    <article class="card" data-category="cultura">
+
+      <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+
+        <span class="mini-category">
+          CULTURA
+        </span>
+
+        <h3>
+          Eventos culturales llenan la ciudad de actividades
+        </h3>
+
+        <p>
+          Música, arte y gastronomía impulsan el turismo regional.
+        </p>
+
+      </div>
+
+    </article>
+
+    <!-- TURISMO -->
+
+    <article class="card" data-category="turismo">
+
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+
+        <span class="mini-category">
+          TURISMO
+        </span>
+
+        <h3>
+          Turismo regional crece durante vacaciones
+        </h3>
+
+        <p>
+          Hoteles y restaurantes reportan ocupación récord.
+        </p>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+  <main>
+
+    <!-- DESTACADAS -->
+
+    <section class="section">
+
+      <div class="section-title">
+        Noticias Destacadas
+      </div>
+
+      <div class="news-grid">
+
+        <article class="card">
+
+          <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop" alt="">
+
+          <div class="card-content">
+
+            <span class="mini-category">
+              POLÍTICA
+            </span>
+
+            <h3>
+              Nuevas propuestas impulsan el desarrollo regional
+            </h3>
+
+            <p>
+              Autoridades locales anunciaron nuevas medidas enfocadas en infraestructura.
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="card">
+
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200&auto=format&fit=crop" alt="">
+
+          <div class="card-content">
+
+            <span class="mini-category">
+              DEPORTES
+            </span>
+
+            <h3>
+              El fútbol regional vive una temporada histórica
+            </h3>
+
+            <p>
+              Equipos de la zona atraen cada vez más público y sponsors.
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="card">
+
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop" alt="">
+
+          <div class="card-content">
+
+            <span class="mini-category">
+              CULTURA
+            </span>
+
+            <h3>
+              Eventos culturales llenan de vida a la ciudad
+            </h3>
+
+            <p>
+              Música, arte y turismo generan gran movimiento este fin de semana.
+            </p>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- VIDEOS -->
+
+    <section class="section">
+
+      <div class="section-title">
+        Videos y Reels
+      </div>
+
+      <div class="video-grid">
+
+        <div class="video-card">
+
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="">
+
+          <div class="play">
+            ▶
+          </div>
+
+        </div>
+
+        <div class="video-card">
+
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop" alt="">
+
+          <div class="play">
+            ▶
+          </div>
+
+        </div>
+
+        <div class="video-card">
+
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?q=80&w=1200&auto=format&fit=crop" alt="">
+
+          <div class="play">
+            ▶
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <h2>InfoNoticias</h2>
+
+    <p>
+      Información clara y ágil para toda la Zona Oeste.
+    </p>
+
+    <div class="footer-links">
+
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">YouTube</a>
+      <a href="#">Contacto</a>
+
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
